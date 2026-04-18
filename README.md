@@ -1,5 +1,25 @@
 # React + TypeScript + Vite
 
+
+# React Hook Form Project
+
+## Features
+- Form validation using react-hook-form
+- Dynamic fields (useFieldArray)
+- Date picker integration
+- Toast notifications
+- Error handling
+
+## Tech Stack
+- React
+- TypeScript
+- React Hook Form
+- React Toastify
+
+## How to run
+npm install
+npm run dev
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
